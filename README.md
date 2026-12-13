@@ -91,6 +91,7 @@ Resources and platforms for learning new languages.
 - [italki](https://www.italki.com/) — Language tutoring marketplace.
 - [LingQ](https://www.lingq.com/) — Language learning through reading and listening.
 - [Forvo](https://forvo.com/) — Pronunciation dictionary and language resource.
+- [Parle French Sound Chart](https://getparle.app/french-sound-chart/) — Free reference with 35 audio models, example words and lookup by French spelling or IPA.
 
 ## Research & Academic Learning
 
