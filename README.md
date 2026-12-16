@@ -91,6 +91,7 @@ Resources and platforms for learning new languages.
 - [italki](https://www.italki.com/) — Language tutoring marketplace.
 - [LingQ](https://www.lingq.com/) — Language learning through reading and listening.
 - [Forvo](https://forvo.com/) — Pronunciation dictionary and language resource.
+- [JLPT Read](https://jlptread.com/japanese-reading) — Japanese graded reading (JLPT N5–N1) with toggleable furigana, audio, and free kanji/kana study tools.
 
 ## Research & Academic Learning
 
