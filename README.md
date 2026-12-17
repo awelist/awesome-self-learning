@@ -91,6 +91,7 @@ Resources and platforms for learning new languages.
 - [italki](https://www.italki.com/) — Language tutoring marketplace.
 - [LingQ](https://www.lingq.com/) — Language learning through reading and listening.
 - [Forvo](https://forvo.com/) — Pronunciation dictionary and language resource.
+- [HSK Read](https://hskread.com/articles) — Graded Chinese reading for HSK levels with optional pinyin and comprehension questions.
 
 ## Research & Academic Learning
 
