@@ -69,6 +69,7 @@ Applications and tools that support learning, practice, and retention.
 - [Readwise](https://readwise.io/) — Tool for reviewing highlights and notes.
 - [ChatGPT](https://chatgpt.com/) — AI assistant for learning, tutoring, brainstorming, and research support.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered search and learning platform.
+- [Visual Timer](https://visualtimer.org/) — Browser-based visual countdown for timed study sessions and practice breaks.
 
 ## Knowledge Management
 
