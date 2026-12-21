@@ -63,6 +63,7 @@ High-quality online course providers and educational programs.
 
 Applications and tools that support learning, practice, and retention.
 
+- [Adun](https://adun.dev/) — AI tutor for planning independent study and reviewing solutions step by step.
 - [Anki](https://apps.ankiweb.net/) — Spaced repetition flashcard software.
 - [Quizlet](https://quizlet.com/) — Study sets and flashcard learning platform.
 - [RemNote](https://www.remnote.com/) — Note-taking and spaced repetition platform.
