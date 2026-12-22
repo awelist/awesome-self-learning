@@ -47,6 +47,7 @@ Free and open resources that support independent learning.
 - [LibreTexts](https://libretexts.org/) — Open-access educational content across many disciplines.
 - [OpenLearn](https://www.open.edu/openlearn/) — Free learning materials from The Open University.
 - [Saylor Academy](https://www.saylor.org/) — Free online courses and educational resources.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open educational health directory offering 60 browser-private clinical calculators, 52 evidence-based medical quizzes across 28 specialties, localized public methodology dossiers, and a 15-language learning index (Zero-PHI, educational reference only).
 
 ## Courses & MOOCs
 
