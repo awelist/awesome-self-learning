@@ -35,6 +35,7 @@ Platforms that provide educational content across a wide range of subjects.
 - [edX](https://www.edx.org/) — University-level courses from institutions around the world.
 - [FutureLearn](https://www.futurelearn.com/) — Online learning platform offering courses and microcredentials.
 - [LinkedIn Learning](https://www.linkedin.com/learning/) — Professional skills and career-focused learning platform.
+- [Scivra](https://scivra.com) — 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
 - [Udemy](https://www.udemy.com/) — Marketplace of courses covering technology, business, creativity, and more.
 
 ## Open Educational Resources
