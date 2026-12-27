@@ -68,6 +68,7 @@ Applications and tools that support learning, practice, and retention.
 - [Quizlet](https://quizlet.com/) — Study sets and flashcard learning platform.
 - [RemNote](https://www.remnote.com/) — Note-taking and spaced repetition platform.
 - [Readwise](https://readwise.io/) — Tool for reviewing highlights and notes.
+- [VibeWords](https://vibewords-app.pages.dev/) — Free offline flashcard app for iPhone and iPad for vocabulary the learner adds, reviewed in both directions with spaced repetition.
 - [ChatGPT](https://chatgpt.com/) — AI assistant for learning, tutoring, brainstorming, and research support.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered search and learning platform.
 
