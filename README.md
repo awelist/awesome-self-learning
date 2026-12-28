@@ -70,6 +70,7 @@ Applications and tools that support learning, practice, and retention.
 - [Readwise](https://readwise.io/) — Tool for reviewing highlights and notes.
 - [ChatGPT](https://chatgpt.com/) — AI assistant for learning, tutoring, brainstorming, and research support.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered search and learning platform.
+- [Cotton](https://www.heycotton.app/for/self-directed-learning) — Chrome extension for independent learners that builds a learning path from free material, with cards and practice tests linked to their sources and an exam plan.
 
 ## Knowledge Management
 
