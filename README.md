@@ -91,6 +91,7 @@ Resources and platforms for learning new languages.
 - [Duolingo](https://www.duolingo.com/) — Language learning platform with gamified lessons.
 - [Memrise](https://www.memrise.com/) — Vocabulary and language learning platform.
 - [Busuu](https://www.busuu.com/) — Language courses with community support.
+- [HSK Read](https://hskread.com/articles) - Graded Mandarin reading platform with HSK-level stories and articles, optional pinyin, translations, audio, vocabulary support, comprehension questions, and supplementary Chinese learning tools.
 - [italki](https://www.italki.com/) — Language tutoring marketplace.
 - [LingQ](https://www.lingq.com/) — Language learning through reading and listening.
 - [Forvo](https://forvo.com/) — Pronunciation dictionary and language resource.
