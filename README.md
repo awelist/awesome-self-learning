@@ -1,8 +1,24 @@
-# Awesome Self-Learning [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Self-Learning
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+## Table of Contents
+
+- [Learning Platforms](#learning-platforms)
+- [Open Educational Resources](#open-educational-resources)
+- [Courses & MOOCs](#courses-moocs)
+- [Learning Tools](#learning-tools)
+- [Knowledge Management](#knowledge-management)
+- [Language Learning](#language-learning)
+- [Research & Academic Learning](#research-academic-learning)
+- [Study Techniques & Methodologies](#study-techniques-methodologies)
+- [Communities](#communities)
+- [Learning Resources](#learning-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of platforms, tools, resources, communities, methodologies, and learning materials for self-directed learning.
 
@@ -11,20 +27,6 @@ Self-learning has never been more accessible. With open educational resources, o
 This list is intended for students, professionals, researchers, educators, career changers, lifelong learners, and anyone interested in learning independently.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Learning Platforms](#learning-platforms)
-- [Open Educational Resources](#open-educational-resources)
-- [Courses & MOOCs](#courses--moocs)
-- [Learning Tools](#learning-tools)
-- [Knowledge Management](#knowledge-management)
-- [Language Learning](#language-learning)
-- [Research & Academic Learning](#research--academic-learning)
-- [Study Techniques & Methodologies](#study-techniques--methodologies)
-- [Communities](#communities)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Learning Platforms
 
@@ -159,4 +161,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
