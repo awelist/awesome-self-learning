@@ -2,8 +2,6 @@ doc "Awesome Self-Learning" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of platforms, tools, resources, communities, methodologies, and learning materials for self-directed learning.
   |
   | Self-learning has never been more accessible. With open educational resources, online courses, digital libraries, AI-powered learning tools, and global communities, individuals can develop new skills and deepen their knowledge across virtually any subject. Effective self-learning combines curiosity, discipline, critical thinking, and lifelong learning habits.
@@ -12,6 +10,7 @@ doc "Awesome Self-Learning" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "Learning Platforms" {
     | Platforms that provide educational content across a wide range of subjects.
     |
