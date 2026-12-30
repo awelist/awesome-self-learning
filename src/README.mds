@@ -1,6 +1,6 @@
 doc "Awesome Self-Learning" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | > A curated list of platforms, tools, resources, communities, methodologies, and learning materials for self-directed learning.
   |
@@ -8,7 +8,7 @@ doc "Awesome Self-Learning" {
   |
   | This list is intended for students, professionals, researchers, educators, career changers, lifelong learners, and anyone interested in learning independently.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "Learning Platforms" {
@@ -73,7 +73,7 @@ toc = auto
     | - [Duolingo](https://www.duolingo.com/) — Language learning platform with gamified lessons.
     | - [Memrise](https://www.memrise.com/) — Vocabulary and language learning platform.
     | - [Busuu](https://www.busuu.com/) — Language courses with community support.
-    | - [HSK Read](https://hskread.com/articles) - Graded Mandarin reading platform with HSK-level stories and articles, optional pinyin, translations, audio, vocabulary support, comprehension questions, and supplementary Chinese learning tools.
+    | - [HSK Read](https://hskread.com/articles) — Graded Mandarin reading platform with HSK-level stories and articles, optional pinyin, translations, audio, vocabulary support, comprehension questions, and supplementary Chinese learning tools.
     | - [italki](https://www.italki.com/) — Language tutoring marketplace.
     | - [LingQ](https://www.lingq.com/) — Language learning through reading and listening.
     | - [Forvo](https://forvo.com/) — Pronunciation dictionary and language resource.
@@ -125,16 +125,16 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Platforms, tools, and resources for online learning and digital education.
-    | - [Awesome EdTech](https://github.com/brandonhimpfen/awesome-edtech) — Platforms and tools for digital learning and education systems.
-    | - [Awesome Classroom Technology](https://github.com/brandonhimpfen/awesome-classroom-technology) — Technology supporting teaching and learning environments.
-    | - [Awesome Learning Management Systems (LMS)](https://github.com/brandonhimpfen/awesome-learning-management-systems) — Platforms for managing courses and learners.
-    | - [Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science) — Resources supporting open research and knowledge sharing.
-    | - [Awesome Computational Linguistics](https://github.com/brandonhimpfen/awesome-computational-linguistics) — Resources and tools for language and NLP learning.
-    | - [Awesome AI Research Tools](https://github.com/brandonhimpfen/awesome-ai-research-tools) — Tools and platforms supporting research and knowledge discovery.
-    | - [Awesome Prompt Engineering](https://github.com/brandonhimpfen/awesome-prompt-engineering) — Resources for working effectively with AI systems.
-    | - [Awesome Mathematics](https://github.com/brandonhimpfen/awesome-mathematics) — Resources for learning and exploring mathematics.
-    | - [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science) — Learning resources and tools for data science.
+    | - [Awesome Online Learning](https://github.com/awelist/awesome-online-learning) — Platforms, tools, and resources for online learning and digital education.
+    | - [Awesome EdTech](https://github.com/awelist/awesome-edtech) — Platforms and tools for digital learning and education systems.
+    | - [Awesome Classroom Technology](https://github.com/awelist/awesome-classroom-technology) — Technology supporting teaching and learning environments.
+    | - [Awesome Learning Management Systems (LMS)](https://github.com/awelist/awesome-learning-management-systems) — Platforms for managing courses and learners.
+    | - [Awesome Open Science](https://github.com/awelist/awesome-open-science) — Resources supporting open research and knowledge sharing.
+    | - [Awesome Computational Linguistics](https://github.com/awelist/awesome-computational-linguistics) — Resources and tools for language and NLP learning.
+    | - [Awesome AI Research Tools](https://github.com/awelist/awesome-ai-research-tools) — Tools and platforms supporting research and knowledge discovery.
+    | - [Awesome Prompt Engineering](https://github.com/awelist/awesome-prompt-engineering) — Resources for working effectively with AI systems.
+    | - [Awesome Mathematics](https://github.com/awelist/awesome-mathematics) — Resources for learning and exploring mathematics.
+    | - [Awesome Data Science](https://github.com/awelist/awesome-data-science) — Learning resources and tools for data science.
   }
 
   section "Contribute" {
